@@ -54,6 +54,10 @@ To install `dateutil` on Ubuntu, run:
 
     $ sudo apt-get install python3-dateutil
 
+To install `dateutil` on openSUSE, run:
+
+    $ sudo zypper install python3-dateutil
+
 or, using pip3:
 
     $ sudo pip3 install python-dateutil
